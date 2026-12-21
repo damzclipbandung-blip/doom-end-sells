@@ -94,7 +94,7 @@ private fun DoomApp(repository: StoreRepository) {
                             label = { Text(item, fontSize = 10.sp) },
                             colors = NavigationBarItemDefaults.colors(
                                 selectedIconColor = Violet, selectedTextColor = Violet,
-                                indicatorColor = Violet.copy(alpha = .15),
+                                indicatorColor = Violet.copy(alpha = .15f),
                                 unselectedIconColor = Muted, unselectedTextColor = Muted
                             )
                         )
